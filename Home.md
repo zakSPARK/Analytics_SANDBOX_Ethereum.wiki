@@ -1,7 +1,7 @@
 Welcome to the Analytics_SANDBOX_Ethereum wiki!
 A dashboard analyzing the Network Growth, Total Sales and Profitability of Creators of NFT on the Sandbox Project on Ethereum.
 
-To interact full with this Dashboard, please visit the dashboard page link here 
+To interact fully with this Dashboard, please visit the dashboard page link here 
 https://flipsidecrypto.xyz/zacchspark-BtYNgs/data-analytics-on-sandbox-metaverse-on-ethereum-6QpkAu
 
 ![image](https://user-images.githubusercontent.com/89643451/233260881-bd7381b2-7f41-4c1b-95a5-831a36c5bf89.png)
